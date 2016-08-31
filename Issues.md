@@ -1,4 +1,4 @@
-spawn cmd ENOENT
+* # spawn cmd ENOENT
 
 `Add C:\Windows\System32\ to the PATH Environment variable`
 
